@@ -2,7 +2,7 @@
 
 This document provides a complete instruction on using GPU acceleration with Concrete ML.
 
-Concrete ML support compiling both built-in and custom models using a CUDA-accelerated backend. However, once
+Concrete ML supports compiling both built-in and custom models using a CUDA-accelerated backend. However, once
 a model is compiled for CUDA, executing it on a non-CUDA-enabled machine will raise an error.
 
 ## Support
@@ -21,7 +21,7 @@ As a result, the Concrete compiler may have difficulty finding suitable GPU-comp
 
 On high-end GPUs like V100, A100, or H100, the performance gains range from 1x to 10x compared to a desktop CPU.
 
-When compared to a high-end server CPUs(64-core or 96-core), the speed-up is typically around 1x to 3x.
+When compared to high-end server CPUs (64-core or 96-core), the speed-up is typically around 1x to 3x.
 
 On consumer grade GPUs such as GTX40xx or GTX30xx, there may be
 little speedup or even a slowdown compared to execution

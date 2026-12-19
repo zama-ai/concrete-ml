@@ -2,7 +2,7 @@
 
 The only place we can say we/our is in a blog post written by a named author. Anything signed Zama should not use we/our. So, no "We" or "Our" in our documentation.
 
-Let's use following conventions for the docs. If a new convention needs to be decided, let's agree and then add it here.
+Let's use the following conventions for the docs. If a new convention needs to be decided, let's agree and then add it here.
 
 ## Style
 
@@ -38,7 +38,7 @@ Let's use following conventions for the docs. If a new convention needs to be de
 
 ## Variables
 
-1. Variables names should use ticks: `variable_name` or `variable_name=10.5`
+1. Variable names should use ticks: `variable_name` or `variable_name=10.5`
 1. If a number is just stated, not in a code block, then it's just 10.5 not `10.5`.
 
 ## Titles

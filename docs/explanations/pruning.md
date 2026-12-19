@@ -19,7 +19,7 @@ The neuron computes:
 
 $$y_k = \phi\left(\sum_i w_ix_i\right)$$
 
-When building a full neural network, each layer will contain multiple neurons, which are connected to the inputs or to the neuron outputs of a previous layer.
+When building a full neural network, each layer will contain multiple neurons, which are connected to the inputs or to the neuron outputs of the previous layer.
 
 ![Fully Connected Neural Network](../figures/network.png)
 
